@@ -1,0 +1,573 @@
+/*tipografias utilizadas*/
+
+@import url('https://fonts.googleapis.com/css2?family=Barrio&family=Chelsea+Market&family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+ *{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "raleway", sans-serif;
+}
+ .seccion1{    
+    background-image:url(./imagenes/fondo.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: top;
+    display: block;
+    }
+/*Nav - Barra de Navegación*/
+
+.navegacion {
+position: fixed;
+top: 0;
+z-index: 4;
+transition: background-color 1s;
+display: flex;
+justify-content: space-between;
+align-items: center;
+width: 100%;
+padding: 10px 40px; 
+
+}
+.computadora{
+   margin-right: auto;
+ 
+}
+#compu{
+    opacity: 0;
+    transition: opacity 3s ease-in-out;
+}
+.nav{
+    display:flex;
+    align-items: center;
+    
+ 
+}
+.menu{
+   
+    font-size:  23px;
+    list-style: none;
+    display: flex;
+    
+}
+
+.menu li{ 
+margin-left: 20px;
+margin-right: 30px;
+display: flex;
+justify-content: right;
+text-align: center;
+white-space: nowrap;
+   
+}
+
+.menu a{
+padding: 10px 5px;
+display: block;
+width:109px ;
+height: 29px;
+color: #FFFFFF;
+text-shadow: 2px 2px #000000;
+text-decoration: none;
+   
+}
+
+ .menu a:hover{
+    text-shadow: none;
+   
+    
+}
+#historia:hover{
+    font-size: smaller; 
+
+}
+#juguemos:hover{
+    font-size: smaller; 
+
+}
+/*header*/
+h1 {
+    text-align: center;
+    font-family: "raleway", sans-serif;
+    font-size: 60px;
+    padding-top: 250px;
+    padding-bottom: 250px;
+    font-weight: 400;
+    color:#FFFFFF;
+    text-shadow: 4px 4px#000000;  
+}
+
+body{
+    display: block;
+}
+/*main*/
+#contenido{
+    justify-content: center;
+    text-align: center;
+    font-family: "raleway", sans-serif;
+    font-size: 50px;
+    font-weight: 500;
+    margin: 80px;
+    color:#2F3645;
+    text-shadow: 1px 2px grey;/*No logro encontrar la forma de hacer la sombra correcta*/
+    
+    }
+
+
+.contenedores{
+    margin: 80px 0px;
+    display:flex;
+    justify-content: space-evenly;
+    gap: 20px;
+    height: 250px;
+    object-fit: cover;
+}
+.imagenDer{
+width: 450px;
+height: 250px;
+margin: 0px;
+margin-bottom: 30px;
+overflow: hidden;
+float: right; }
+
+
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%); 
+  }
+  to {
+    transform: translateX(0); 
+  }
+}
+
+.imagenIzq{
+width: 450px;
+height: 250px;
+margin: 0px;
+margin-bottom: 30px;
+overflow: hidden;
+float: left; 
+ 
+}
+
+@keyframes slideInLeft {
+  from {
+    transform: translateX(-100%); 
+  }
+  to {
+    transform: translateX(0); 
+  }
+}
+
+.parrafo{
+  font-family: "raleway", sans-serif;
+  font-size:  16px;  
+ text-align: center;
+ 
+}
+
+.links{
+    
+    display: flex;
+    justify-content: center;
+    gap: 275px;
+    text-align: center;
+    height: 35px;
+   
+       
+}
+.links a{
+    text-decoration:none;
+    font-family: "raleway", sans-serif;
+    font-size:  16px;
+    color: #FFFFFF;
+  
+        
+}
+
+#historiaLink{
+    background-color: #2F3645;
+    width: 350PX;
+    padding-top: 8px;
+    padding-bottom: 8px;
+   }
+ 
+
+#juegoLink{
+    background-color: #2F3645;
+    width: 350px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+     
+
+main{
+    padding-bottom: 100px;
+}
+/*footer*/
+footer{
+    background-color:#2F3645;}
+
+.contenedorFooter{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 30px;
+    height: 200px;
+    text-align: center;
+    align-items: center;
+    padding: 90px;
+}
+.parrafoFooter {
+    display: flex;
+    gap: 80px;
+    justify-content: space-between;
+    text-align: center;
+}
+#logo{
+    height: 80px;
+ }
+
+#pFooter2{
+    
+    font-family: "raleway", sans-serif;
+    font-size: 14px;
+    color: #FFFFFF;}
+
+
+.pFooter1{
+    font-family: "raleway", sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    color: #FFFFFF;
+   
+}
+
+/*cambios al hacer scroll*/
+
+.navegacion.scrolled{
+    background-color: #FFFFFF;
+    }
+.scrolled a:hover {
+    color: black; 
+    font-weight: bold;
+  }
+.scrolled a{
+    color: #2F3645;
+    text-shadow: 2px 2px #000000;
+}
+ 
+/*HISTORIA*/
+
+.seccionHistoria{    
+    background-image: linear-gradient(#2f3645b3 0, #2f3645b3 100%),url(./imagenes/historia-programacion.jpg) ;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: top;
+    display: block;
+    position: relative;
+    height: 480px;
+}
+
+main{
+    perspective: 800px;
+}
+.historiaContenedor{
+    padding: 100px;
+    margin-bottom: 140PX;
+    margin-top:100px;
+    perspective: 800px;
+   
+}
+.titularesHistoria{
+
+    padding-bottom: 60px;
+    text-align: center;  
+    font-family: "raleway", sans-serif;
+    font-size: 50px;
+    font-weight: 500;
+    color:#2F3645;
+    text-shadow: 1px 2px grey;/*No logro encontrar la forma de hacer la sombra correcta*/
+}
+
+.texto1{
+   
+font-family: "raleway", sans-serif;
+font-size:  16px;  
+ text-align: left;
+ color: #2F3645;
+ width: 600px;
+ 
+}
+.prueba{
+    display: flex;
+    flex-direction: row;
+    column-gap: 20px;
+    row-gap: 60px;
+    align-items: center;
+    justify-content: center;
+    perspective: 800px;
+    perspective-origin: top;
+         
+}
+
+.prueba img{
+width: 600px;
+height: 100%;}
+
+ #img1 #img2, #img3, #textoImg1, #textoImg2, #textoImg3 {
+transform: rotateY(0deg) translateZ(0px); 
+animation-duration: 1.5s;
+animation-timing-function: ease-in-out;
+transform-style: preserve-3d;
+opacity: 0;
+visibility: hidden;
+}
+
+/*Animaciones Historia*/
+@keyframes slideInHistoria1 {
+
+   0% {
+            opacity: 0;
+            transform: translateZ(-500px) translateX(500px) rotateY(-45deg);
+            visibility: visible;
+        }
+        100% {
+            transform:translateZ(0px);
+            visibility: visible;
+            opacity:1;
+        }
+        }
+
+
+
+@keyframes slideInHistoria2 {
+
+   0% {
+            transform:translateZ(-500px) translateX(-500px) rotateY(45deg);
+            visibility: visible;
+        }
+        100% {
+            transform:translateZ(0px);
+            visibility: visible;
+            opacity:1;
+        }
+        }
+
+@keyframes slideInHistoria3 {
+
+   0% {
+            transform:translateZ(500px) translateX(500px);
+            visibility: visible;
+        }
+        100% {
+            transform:translateZ(0px);
+            visibility: visible;
+            opacity:1;
+        }
+        }
+
+@keyframes slideInHistoria4 {
+
+   0% {
+            transform:translateZ(500px) translateX(-500px);
+            visibility: visible;
+        }
+        100% {
+            transform:translateZ(0px);
+            visibility: visible;
+            opacity:1;
+        }
+        }
+
+/*Video*/
+.videoFinal{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.hablemos{
+
+font-family: "raleway", sans-serif;
+font-size:  32px; 
+ color: #2F3645; 
+ font-weight: 500;
+ text-shadow:  1px 1px white, 2px 2px gray;
+ text-align: center;
+         
+}
+  .videoHistoria {
+  width: 900px;
+  box-sizing: border-box;
+  display: block;
+  justify-content: center;
+  background-color: #2F3645;
+ margin-top: 70px;
+ }  
+
+video {
+width: 900px;
+display: block;
+justify-content: center;
+}
+   
+
+.controles{
+padding: 20px;
+border: 2px solid black;
+width: 900px;
+display: flex;
+gap: 20px;
+justify-content: space-between
+;
+}
+
+.playPausa{
+    width: 80px;
+    height: 35px;
+    border: 1px,solid black;
+    box-shadow:1.3px 1.3px 1.3px 1.3px #FFFFFF;
+}
+
+#duracionVideo{
+font-family: "raleway", sans-serif;
+font-size:  14px; 
+ color: #FFFFFF; 
+ font-weight: 500;
+ text-align: center;
+}
+
+
+/*JUGUEMOS*/
+
+.seccionJuguemos{    
+   
+    background-image: linear-gradient(#2f3645b3 0, #2f3645b3 100%),url(./imagenes/img2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: top;
+    display: block;
+    position: relative;
+    height: 480px;
+    margin-bottom: 120px;
+}
+
+
+/* Juguemos*/
+
+.seccionJuguemos{    
+   
+    background-image: linear-gradient(#2f3645b3 0, #2f3645b3 100%),url(./imagenes/img2.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: top;
+    display: block;
+    position: relative;
+    height: 480px;
+    margin-bottom: 120px;
+}
+.hablemos{
+    padding: 40px 10px;
+    transition: color 3s;
+}
+.puzzleContenedor{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.dropzones{
+    display: flex;
+    flex-direction: row;
+    transition: opacity 1s;
+    gap:20px;
+    transform:scale(1);
+    transition:gap 3s ease-out,transform 3s ease;
+}
+.dropzone{
+    width: 200px;
+    height: 350px;
+    display: flex;
+    border: 2px solid black;
+    background-color: grey;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    color:#FFFFFF;
+}
+#seccionArriba #pieza1{
+    transform: rotate(8deg);
+}
+#seccionArriba #pieza2{
+    transform: rotate(-10deg);
+}
+#seccionAbajo{
+    height: 200px;
+}
+#seccionAbajo>img{
+    transform: rotate(93deg);
+}
+.cajaHover:hover{
+    background-color: #1d1d1d;
+    
+}
+.cajaHover:hover>p{
+    color: var(--colorLight);
+}
+#seccionArriba{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    height: fit-content;
+}
+#pieza1,#pieza2,#pieza3{
+    width: 200px;
+    height: 350px;
+}
+#pieza1{
+    align-self: flex-start;
+}
+#pieza2{
+    align-self: flex-end;
+}
+
+.botonReiniciar{
+    display:flex;
+    margin:auto;
+    background-color: #2F3645;
+    text-transform: uppercase;
+    font-weight: 300;
+    padding: 10px 100px;
+    color: #FFFFFF;
+    visibility: hidden;
+}
+
+.visible{
+    visibility: visible;
+}
+
+@keyframes felicitaciones {
+    
+  0% {
+    transform: scale(1); 
+  }
+  50% {
+    transform: scale(1.5); 
+  }
+  100% {
+    transform: scale(1); 
+  }
+}
+  
+/*https://github.com/ayelenVerna/ProyectoFinal.git*/
+  

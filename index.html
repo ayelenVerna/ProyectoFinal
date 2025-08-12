@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto-Final</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./imagenes/logo.png">
+</head>
+<body>
+    <section class="seccion1">
+    <div class="navegacion">
+        <div class="computadora">
+        <a href="./index.html">  
+        <svg id="compu" width="200" height="90">
+        <rect x="55" y="55" width="25" height="10" fill="grey" stroke="grey" stroke-width="3" ></rect><!--base-->
+
+        <rect x="30" y="10" width="75" height="45" fill="black" stroke="grey" stroke-width="7" ></rect><!--pantalla-->
+        <rect x="28" y="8" width="80" height="50" fill="none" stroke="black" stroke-width="1" ></rect><!--borde-->
+        <polygon points="35 70, 101 70, 110 80, 25 80" fill=black stroke=grey stroke-width="3"/>
+        <polygon points="35 69, 102 69, 112 81, 23 81" fill=none stroke=black stroke-width="1"/>
+        
+        <line x1="38" y1="20" x2="85" y2="20" stroke="green" stroke-width="2"></line>
+        <line x1="38" y1="24" x2="85" y2="24" stroke="green" stroke-width="2"></line>
+        <line x1="38" y1="28" x2="50" y2="28" stroke="green" stroke-width="2"></line>
+        <line x1="38" y1="32" x2="98" y2="32" stroke="green" stroke-width="2"></line>
+        <line x1="38" y1="36" x2="98" y2="36" stroke="green" stroke-width="2"></line>
+        <line x1="38" y1="40" x2="98" y2="40" stroke="green" stroke-width="2"></line>
+
+    </svg>
+
+        </div>
+        <nav class="nav"> 
+            <ul class="menu">
+                <li id="historia"><a href="./historia.html" target="_blank">HISTORIA</a></li>
+                <li id="juguemos"><a href="./juguemos.html"  target=" _blank">JUGUEMOS</a></li>
+            </ul>
+       </nav>
+       </div>
+        <header>
+             <h1 >PROGRAMACION E HISTORIA</h1>
+        </header>
+     </section>
+     <main>
+        <section>
+            <h2 id="contenido">CONTENIDO</h2>
+            <div class="contenedores">
+                 <div class="contenedor1"><img src="./imagenes/historia-programacion.jpg" alt="computadora antigua y disketes" class="imagenIzq">
+                    <p class="parrafo">conozcamos un poco sobre la historia de la </p>
+                    <P class="parrafo">Programación.</P>
+                </div>
+                  
+            <div class="contenedor2"><img src="./imagenes/img2.jpg" alt="persona escribiendo en computadora" class="imagenDer">
+                    <p class="parrafo">Vamos a jugar un poco utilizando métodos aprendidos</p>
+                    <P class="parrafo">en clase.</P>
+                </div>
+                    
+            </div>
+            <div class="links">
+                <div id="historiaLink"><a href="./historia.html" target="_blank">IR A HISTORIA</a></div>
+                <div id="juegoLink"> <a href="./juguemos.html" target="_blank">IR A JUEGO</a></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+    <div class="contenedorFooter">
+        <div class="parrafoFooter">
+            <img id="logo" src="./imagenes/logo.png" alt="Logo de mi sitio web" >
+            <p class="pFooter1">PROGRAMACION <br> E <br> HISTORIA</p>
+        </div>
+         <p id="pFooter2">Sitio con fines educativos - Creado por M.Victoria Lopez</p>
+    </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

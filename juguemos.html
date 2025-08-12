@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto-Final</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="./imagenes/logo.png">
+</head>
+<body>
+    <section class="seccionJuguemos">
+    <div class="navegacion">
+        <div class="computadora">
+        <a href="./index.html">  
+        <svg id="compu" width="200" height="90">
+        <rect x="55" y="55" width="25" height="10" fill="grey" stroke="grey" stroke-width="3" ></rect><!--base-->
+
+        <rect x="30" y="10" width="75" height="45" fill="black" stroke="grey" stroke-width="7" ></rect><!--pantalla-->
+        <rect x="28" y="8" width="80" height="50" fill="none" stroke="black" stroke-width="1" ></rect><!--borde-->
+        <polygon points="35 70, 101 70, 110 80, 25 80" fill=black stroke=grey stroke-width="3"/>
+        <polygon points="35 69, 102 69, 112 81, 23 81" fill=none stroke=black stroke-width="1"/>
+        
+        <line x1="38" y1="20" x2="85" y2="20" stroke="green" stroke-width="2"></line>
+        <line x1="38" y1="24" x2="85" y2="24" stroke="green" stroke-width="2"></line>
+        <line x1="38" y1="28" x2="50" y2="28" stroke="green" stroke-width="2"></line>
+        <line x1="38" y1="32" x2="98" y2="32" stroke="green" stroke-width="2"></line>
+        <line x1="38" y1="36" x2="98" y2="36" stroke="green" stroke-width="2"></line>
+        <line x1="38" y1="40" x2="98" y2="40" stroke="green" stroke-width="2"></line>
+
+    </svg>
+
+        </div>
+        <nav class="nav"> 
+            <ul class="menu">
+                <li id="historia"><a href="./historia.html" target="_blank">HISTORIA</a></li>
+                <li id="juguemos"><a href="./juguemos.html" target=" _blank">JUGUEMOS</a></li>
+            </ul>
+       </nav>
+       </div>
+       <header >
+       
+             <h1 >JUGUEMOS UN POCO</h1>
+           
+        </header>
+        
+     </section>
+     <main>
+      
+
+<div class="hablemos"><h2 >Armemos el rompecabezas y veamos que imagen es...</h2></div>
+
+        <section class="puzzleContenedor">
+            <div id="seccionArriba">
+                <img class="piezas" id="pieza1" src="./imagenes/rompe2.png" alt="imagen-rompecabezas"  draggable="true"/>                
+                <div class="dropzones" >
+                    <div class="dropzone cajaHover" id="dropzone1">
+                        <p>Arrastre y suelte la imágene aquí</p>
+                    </div>
+                    <div class="dropzone cajaHover" id="dropzone2">
+                        <p>Arrastre y suelte la imágen aquí</p>
+                    </div>
+                    <div class="dropzone cajaHover" id="dropzone3">
+                        <p>Arrastre y suelte la imágen aquí</p>
+                    </div>
+                </div>
+                <img class="piezas" id="pieza2" src="./imagenes/Rompe1.png" alt="imagen-rompecabezas" draggable="true" />
+            </div>
+            <div id="seccionAbajo">
+                <img class="piezas" id="pieza3" src="./imagenes/Rompe3.png" alt="imagen-rompecabezas" draggable="true" />                
+            </div>
+
+        </section>
+        
+    </main>
+    <button class="botonReiniciar" onclick="reinicio()"  >Reiniciar</button>
+    <script src="./script.js"></script>
+</body>
+</html>
